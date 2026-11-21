@@ -12,6 +12,8 @@ Menu bar productivity suite for Apple Silicon Macs — [komi.marksdo.com](https:
 brew install --cask marksdo/tap/komi
 ```
 
+On Homebrew 7+, if prompted that the third-party tap is untrusted, run `brew trust marksdo/tap` first.
+
 ### Upgrade
 
 ```sh
