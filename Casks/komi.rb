@@ -2,8 +2,7 @@ cask "komi" do
   version "2.0,8"
   sha256 "d35fcc5521def3a64d4051120d3ed78cb87e7cafaa8d83d4cc0587db16c3da8f"
 
-  url "https://download.marksdo.com/apps/Komi/V#{version.csv.first}-b#{version.csv.second}/Komi.zip",
-      verified: "download.marksdo.com/apps/Komi/"
+  url "https://download.marksdo.com/apps/Komi/V#{version.csv.first}-b#{version.csv.second}/Komi.zip"
   name "Komi"
   desc "Menu bar productivity suite for Apple Silicon Macs"
   homepage "https://komi.marksdo.com/"
@@ -15,7 +14,7 @@ cask "komi" do
 
   auto_updates true
   depends_on arch: :arm64
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "Komi.app"
 
