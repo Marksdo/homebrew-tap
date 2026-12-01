@@ -1,6 +1,6 @@
 cask "komi" do
-  version "2.2,10"
-  sha256 "8ef6c26b3e2a59cb489ae5b0c196e70aa04124fb8f38880ead1cbe85937c9070"
+  version "2.3,11"
+  sha256 "9e4a106677026cebe443096fd609573782801640ab2152b7fefe3d62c1751a47"
 
   url "https://download.marksdo.com/apps/Komi/V#{version.csv.first}-b#{version.csv.second}/Komi.zip"
   name "Komi"
