@@ -1,8 +1,8 @@
 cask "superme" do
-  version "0.97,31"
-  sha256 "ffad2450245c405c6610c580ee4fc1bb65a1ec9a7afa3b47e1ac938ded7539e4"
+  version "0.98,32"
+  sha256 "361a2008912d01e1f90dcac34d3a3b5600ec2ccccd5fc27e64120ca7b762ed7d"
 
-  url "https://download.marksdo.com/apps/SuperMe/V0.97-b31/SuperMe.dmg"
+  url "https://download.marksdo.com/apps/SuperMe/V0.98-b32/SuperMe.dmg"
   name "SuperMe"
   desc "Family learning activities, practice rewards, and parental controls"
   homepage "https://superme.marksdo.com/"
