@@ -1,8 +1,8 @@
 cask "superme" do
-  version "0.99,33"
-  sha256 "b3f5d8bf2405377f0986631becad77a85cb05ae85de7c03940706b658a656f3d"
+  version "1.0,34"
+  sha256 "eacae39178e30c3c3059d57bdfb75a47a415f7329858843248d06774723c24b1"
 
-  url "https://download.marksdo.com/apps/SuperMe/V0.99-b33/SuperMe.dmg"
+  url "https://download.marksdo.com/apps/SuperMe/V1.0-b34/SuperMe.dmg"
   name "SuperMe"
   desc "Family learning activities, practice rewards, and parental controls"
   homepage "https://superme.marksdo.com/"
@@ -14,7 +14,7 @@ cask "superme" do
 
   auto_updates true
   depends_on arch: :arm64
-  depends_on macos: :sonoma
+  depends_on macos: :sequoia
 
   app "SuperMe.app"
 end
